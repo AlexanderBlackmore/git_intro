@@ -1,1 +1,2 @@
 Alexander Blackmore
+blackmoa@oregonstate.edu
